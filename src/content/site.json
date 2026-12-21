@@ -1,0 +1,117 @@
+{
+  "brand": "Form & Field",
+  "hero": {
+    "eyebrow": "Independent interior design studio · Brooklyn, NY",
+    "title": "A little more room to",
+    "highlight": "feel at home.",
+    "description": "We shape considered, character-filled spaces around the way you really live. Warm materials, clear thinking, and a few unexpected details. Always yours.",
+    "primaryCta": "Explore our work",
+    "secondaryCta": "Meet the studio",
+    "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1500&q=88",
+    "imageAlt": "Warm, light-filled living room with sculptural furniture"
+  },
+  "sections": [
+    {
+      "id": "studio",
+      "type": "intro",
+      "eyebrow": "The way we see it",
+      "title": "Good spaces make everyday life feel a little more like yours.",
+      "intro": "A home should hold your routines, your people, and all the things you have collected along the way. We bring the big picture into focus, then sweat the small stuff that makes it feel personal.",
+      "items": [
+        {
+          "title": "12 years",
+          "body": "making thoughtful spaces"
+        },
+        {
+          "title": "48 homes",
+          "body": "made to feel like home"
+        },
+        {
+          "title": "One studio",
+          "body": "small by choice"
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "type": "services",
+      "eyebrow": "What we do",
+      "title": "A good plan changes everything.",
+      "intro": "From a single room that needs a reset to a home ready for its next chapter, we meet you where you are.",
+      "items": [
+        {
+          "title": "Full-service interiors",
+          "body": "A complete, considered transformation from first sketch to final styling.",
+          "meta": "01 / Complete homes"
+        },
+        {
+          "title": "Room refresh",
+          "body": "A focused rethink of layout, light, colour, and the pieces that bring it all together.",
+          "meta": "02 / One room at a time"
+        },
+        {
+          "title": "Design direction",
+          "body": "A clear, practical roadmap for the projects you want to take on yourself.",
+          "meta": "03 / Ideas into action"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "type": "projects",
+      "eyebrow": "A few recent stories",
+      "title": "Made for real life.",
+      "intro": "Every project starts with listening. Here are a few of the places that came next.",
+      "items": [
+        {
+          "title": "Clinton Hill Brownstone",
+          "body": "A family home with room for everyone.",
+          "meta": "Brooklyn · Full-service",
+          "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1100&q=86",
+          "alt": "Sunlit Brooklyn style living room"
+        },
+        {
+          "title": "The Sunday Apartment",
+          "body": "A softer landing in the middle of the city.",
+          "meta": "Manhattan · Room refresh",
+          "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=86",
+          "alt": "Minimal apartment with warm natural materials"
+        },
+        {
+          "title": "A Place on the Ridge",
+          "body": "Slow mornings, long dinners, and open air.",
+          "meta": "Hudson Valley · Full-service",
+          "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=86",
+          "alt": "Quiet countryside home with layered textures"
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "type": "process",
+      "eyebrow": "A clear way through",
+      "title": "Thoughtful from the first hello.",
+      "intro": "Good work comes from good collaboration. We keep the process personal, the decisions clear, and the surprises to the fun kind.",
+      "items": [
+        {
+          "title": "We listen",
+          "body": "We start with your routines, priorities, and the feeling you want to come home to."
+        },
+        {
+          "title": "We make a plan",
+          "body": "Together, we set a clear direction, timeline, and budget before the fun decisions begin."
+        },
+        {
+          "title": "We bring it to life",
+          "body": "We coordinate the details and stay close through installation, right down to the last lamp."
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "eyebrow": "A good place to begin",
+    "title": "Tell us what home could feel like.",
+    "description": "A few words about your space is all we need to start a conversation.",
+    "email": "hello@formandfield.studio"
+  }
+}
